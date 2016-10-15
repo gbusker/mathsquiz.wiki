@@ -1,7 +1,7 @@
 # Skills required
 
 * github - pull, add, commit, push
-* * create github account
+  * create github account
 
 * shell - cd, run node
 * finder - see files
